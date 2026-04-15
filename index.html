@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Laxmeeta — Creative Developer & Designer. Building beautiful digital experiences." />
+  <title>Laxmeeta | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">laxmeeta.</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">👋 Hello, I'm</p>
+      <h1 class="hero-name reveal">Laxmeeta</h1>
+      <p class="hero-sub reveal">Creative Developer &amp; UI Designer<br/>building stunning digital experiences.</p>
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="36" r="20" fill="#a78bfa"/>
+                <ellipse cx="50" cy="80" rx="32" ry="22" fill="#7c3aed"/>
+              </svg>
+            </div>
+          </div>
+          <div class="floating-badge badge-1">✨ Creative</div>
+          <div class="floating-badge badge-2">🚀 Fast</div>
+        </div>
+        <div class="about-text reveal">
+          <span class="section-tag">About Me</span>
+          <h2>Designing with purpose, coding with passion.</h2>
+          <p>I'm a full-stack developer and designer who loves crafting products that are both beautiful and functional. I believe great design is invisible — it just works.</p>
+          <p>From pixel-perfect interfaces to scalable back-end systems, I bring ideas to life with clean code and thoughtful UX.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2>Things I've built</h2>
+      </div>
+      <div class="work-grid">
+        <article class="card reveal" id="project-1">
+          <div class="card-icon" style="background: linear-gradient(135deg,#6366f1,#8b5cf6);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Analytics Dashboard</h3>
+          <p>A real-time data visualization platform with interactive charts and dark-mode UI.</p>
+          <div class="card-tags"><span>React</span><span>D3.js</span><span>Node</span></div>
+        </article>
+        <article class="card reveal" id="project-2">
+          <div class="card-icon" style="background: linear-gradient(135deg,#0ea5e9,#6366f1);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>E-Commerce App</h3>
+          <p>A full-stack shopping experience with seamless checkout and product management.</p>
+          <div class="card-tags"><span>Next.js</span><span>Stripe</span><span>MongoDB</span></div>
+        </article>
+        <article class="card reveal" id="project-3">
+          <div class="card-icon" style="background: linear-gradient(135deg,#f59e0b,#ef4444);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Productivity SaaS</h3>
+          <p>A task management tool with AI-powered scheduling and real-time collaboration.</p>
+          <div class="card-tags"><span>Vue</span><span>Firebase</span><span>OpenAI</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-pill">HTML &amp; CSS</div>
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">React / Next.js</div>
+        <div class="skill-pill">Node.js</div>
+        <div class="skill-pill">Python</div>
+        <div class="skill-pill">UI / UX Design</div>
+        <div class="skill-pill">MongoDB</div>
+        <div class="skill-pill">PostgreSQL</div>
+        <div class="skill-pill">Docker</div>
+        <div class="skill-pill">Figma</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box reveal">
+        <span class="section-tag">Contact</span>
+        <h2>Let's work together</h2>
+        <p>Have a project in mind? I'd love to hear about it — let's build something great.</p>
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <input id="contact-name" type="text" placeholder="Your Name" required />
+            <input id="contact-email" type="email" placeholder="Your Email" required />
+          </div>
+          <textarea id="contact-message" placeholder="Tell me about your project…" rows="4" required></textarea>
+          <button id="contact-submit" type="submit" class="btn btn-primary">Send Message 🚀</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Crafted with ❤️ by <strong>Laxmeeta</strong> &copy; 2024</p>
+    <div class="social-links">
+      <a href="#" aria-label="GitHub" id="social-github">GitHub</a>
+      <a href="#" aria-label="LinkedIn" id="social-linkedin">LinkedIn</a>
+      <a href="#" aria-label="Twitter" id="social-twitter">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
